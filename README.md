@@ -75,7 +75,7 @@ Esta aplicación es una **Single Page Application (SPA) pura con Vite y React**.
      dist
      ```
 5. *(Opcional)* En la sección **Environment Variables**, puedes agregar:
-   - `VITE_GEMINI_API_KEY`: Tu clave de Google Gemini API (si deseas que genere propuestas personalizadas con IA en vivo; si no la agregas, el sistema cuenta con respuestas heurísticas automáticas de respaldo).
+   - `VITE_GEMINI_import.meta.env.VITE_GEMINI_API_KEY`: Tu clave de Google Gemini API (si deseas que genere propuestas personalizadas con IA en vivo; si no la agregas, el sistema cuenta con respuestas heurísticas automáticas de respaldo).
 6. Haz clic en **"Create Static Site"**.
 7. ¡Listo! Render compilará tu aplicación en menos de 1 minuto y te dará una URL pública tipo `https://tu-proyecto.onrender.com`.
 
